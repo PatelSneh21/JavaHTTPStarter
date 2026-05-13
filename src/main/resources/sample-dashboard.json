@@ -1,0 +1,36 @@
+{
+  "team": {
+    "name": "Atlas",
+    "active": true,
+    "members": [
+      {
+        "id": 101,
+        "name": "Maya",
+        "skills": ["api", "ops"]
+      },
+      {
+        "id": 102,
+        "name": "Leo",
+        "skills": ["ui", "data"]
+      }
+    ]
+  },
+  "tasks": [
+    {
+      "taskId": "task-1",
+      "status": "open",
+      "priority": 223324
+    },
+    {
+      "taskId": "task-2",
+      "status": "done",
+      "priority": 1
+    }
+  ],
+  "settings": {
+    "notifications": {
+      "email": true,
+      "sms": false
+    }
+  }
+}
